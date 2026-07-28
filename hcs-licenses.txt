@@ -3,7 +3,7 @@
 # any edit invalidates the signature below until
 # re-signed with `LicenseGen.exe signlist` or via
 # the License Manager UI.
-issued = 2026-07-28T13:26:46Z
+issued = 2026-07-28T14:01:38Z
 
 # ── active devices ───────────────────────────────────────────────
 allowed-fingerprint = 72BC81BD7D4D3DE3   # UPF-111
@@ -16,8 +16,8 @@ allowed-fingerprint = 30C4CAB39796879D   # SB-2
 allowed-fingerprint = 929851B3275D1EBB   # SB-3
 
 # ── company site licences ───────────────────────────────────────
-allowed-site = UPF   # upf
+allowed-site = UPF   # UPF
 
 # ── revoked devices / codes ──────────────────────────────────────
 # (none — no revocations currently in effect)
-signature = hHiRG3F35CQGS2ZfEFRUsghgHwspYR9YHSEEt40Fi2JCXtQ34uv5zWWl7gAxCH8Pp6fKag1wD+WU6OikTrqGNe7hVlM8SecPzA8+pQInOoJgWD6JHQBdZAfXxYsZVtFuoTrf2BVXLYOBc0k9xyvEoJQlLNIvn50v1CzTqg4xVNoDtVBfWsqMhUUDDhGGFUGIAPhNcARztoHVcUgt3AhD0fru4pPZIrSY4KEsITpvyAMkMvwzEy2Dbz+nIl+pKmeTgCxwW2eLETLlCM65E8affjlwDCDfO/XlKiTRQy3V0e+T++kcDcazFFaKBhmwKDNLjrEnk10Z7F6X2/TIfLyoQw==
+signature = sq7XNxt76XPB8NQ/SU3dJXKyInyg8A+wWfrsC4Du+8WWaejZBfjLayaQfyYl0OLHo1S5r7f2/UzYpbjtjasQYcCktggSssNPIcb+n7Vn1aIVwaUbzM7rgn5gXrO+ukLLvsOumD2SARpD3NrHc+2QlY87DBUymy+bF/vFJc45PvqfIzJhn4RL85e+c9xJI1Rr3gV6e/LMX/YH+dOsNYQaJfTYHzwvPHGzEfW1iD/pMqCR35HXlGtvNbFq2q4KdCtLVk8aP3HjWxeUhTqmEnmRk//k9vdOEX503R8CY+Lkl4IcvRSqNJd2//3Eq3Xx/dcoaoZvgxXJnUsIo1SAH+6ctg==

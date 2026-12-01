@@ -1,0 +1,11 @@
+# SaddleFrame Designer signed licence list
+# Managed by SaddleFrameLicenseTool.exe. Do not edit by hand -
+# any change to an ID or date invalidates the signature below.
+issued = 2026-12-01T08:48:22Z
+
+# -- active devices --
+allowed-fingerprint = E98F-F83A-F8F6-8981-F4FB   # Farhan azizi
+
+# -- revoked devices --
+# (none)
+signature = +MH4G8mPnEK4oC2bsbSa6MViB/uENzC5gsTbljMwkivLtRFRXGswXUhOmkSE6utiWQcz+oduQoXkVFq9BM5NMQ==

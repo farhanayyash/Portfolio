@@ -1,1 +1,10 @@
+# SaddleFrame Designer signed licence list
+# Managed by SaddleFrameLicenseTool.exe. Do not edit by hand -
+# any change to an ID or date invalidates the signature below.
+issued = 2026-12-01T08:55:30Z
 
+# -- active devices --
+
+# -- revoked devices --
+revoked-fingerprint = E98F-F83A-F8F6-8981-F4FB   # revoked 2026-12-01
+signature = D2eWQIvbnJXMsK62MhNlI4EZFDHiJH85czgwZlhXSEoxp4B/L7vXvIMyrqVdnEOoKL+QkZJqQtRDqjf+wGriQA==
